@@ -1,0 +1,22 @@
+{
+  "timer": {
+    "focus_duration_minutes": 90,
+    "break_duration_minutes": 10,
+    "long_break_duration_minutes": 30,
+    "sessions_before_long_break": 3
+  },
+  "goals": {
+    "daily_focus_hours": 8,
+    "weekly_focus_hours": 40,
+    "daily_sessions": 5
+  },
+  "notifications": {
+    "enabled": true,
+    "sound_enabled": true
+  },
+  "appearance": {
+    "theme": "dark"
+  },
+  "hardcore_mode": false,
+  "startup_with_windows": false
+}
